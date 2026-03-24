@@ -1,0 +1,83 @@
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://0.0.0.0:3001
+✓ Ready in 267ms
+
+ GET / 200 in 258ms (next.js: 135ms, application-code: 123ms)
+ GET /login? 200 in 68ms (next.js: 15ms, application-code: 53ms)
+ GET /admin 200 in 455ms (next.js: 412ms, application-code: 43ms)
+ GET /admin/login 200 in 288ms (next.js: 268ms, application-code: 19ms)
+ GET /admin 200 in 20ms (next.js: 3ms, application-code: 16ms)
+ GET /admin/users 200 in 810ms (next.js: 746ms, application-code: 64ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/knowledge-bases 200 in 375ms (next.js: 337ms, application-code: 38ms)
+ GET /admin/tenants 200 in 431ms (next.js: 393ms, application-code: 38ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/models 200 in 468ms (next.js: 418ms, application-code: 50ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/users 200 in 46ms (next.js: 4ms, application-code: 42ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /login 200 in 50ms (next.js: 6ms, application-code: 44ms)
+○ Compiling /chat ...
+ GET /chat 200 in 8.4s (next.js: 8.0s, application-code: 410ms)
+ GET /chat 200 in 25ms (next.js: 17ms, application-code: 9ms)
+ GET /chat 200 in 24ms (next.js: 5ms, application-code: 19ms)
+ GET /chat 200 in 12ms (next.js: 6ms, application-code: 6ms)
+ GET /chat 200 in 17ms (next.js: 3ms, application-code: 13ms)
+ GET /rag 200 in 910ms (next.js: 894ms, application-code: 16ms)
+ GET /login 200 in 20ms (next.js: 2ms, application-code: 18ms)
+ GET /chat 200 in 35ms (next.js: 6ms, application-code: 29ms)
+ GET /chat 200 in 9ms (next.js: 3ms, application-code: 6ms)
+ GET /chat 200 in 16ms (next.js: 3ms, application-code: 13ms)
+ GET /login 200 in 15ms (next.js: 2ms, application-code: 13ms)
+ GET /login 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /login 200 in 30ms (next.js: 1797µs, application-code: 28ms)
+ GET /chat 200 in 39ms (next.js: 9ms, application-code: 30ms)
+ GET /rag 200 in 16ms (next.js: 2ms, application-code: 14ms)
+ GET /chat 200 in 20ms (next.js: 5ms, application-code: 14ms)
+ GET /rag 200 in 17ms (next.js: 1877µs, application-code: 15ms)
+ GET /chat 200 in 20ms (next.js: 4ms, application-code: 16ms)
+ GET /rag 200 in 22ms (next.js: 3ms, application-code: 18ms)
+ GET /deep-research 200 in 479ms (next.js: 459ms, application-code: 21ms)
+ GET /workflows 200 in 424ms (next.js: 405ms, application-code: 19ms)
+ GET /rag 200 in 17ms (next.js: 2ms, application-code: 15ms)
+ GET /chat 200 in 18ms (next.js: 4ms, application-code: 14ms)
+ GET /chat 200 in 35ms (next.js: 5ms, application-code: 30ms)
+ GET /rag 200 in 25ms (next.js: 2ms, application-code: 22ms)
+ GET /chat 200 in 25ms (next.js: 4ms, application-code: 20ms)
+ GET /login 200 in 14ms (next.js: 1738µs, application-code: 12ms)
+ GET /chat 200 in 30ms (next.js: 4ms, application-code: 26ms)
+ GET /chat 200 in 9ms (next.js: 4ms, application-code: 5ms)
+ GET /chat 200 in 15ms (next.js: 3ms, application-code: 12ms)
+ GET /login 200 in 16ms (next.js: 2ms, application-code: 14ms)
+ GET /admin 200 in 30ms (next.js: 2ms, application-code: 28ms)
+ GET /admin/tenants 200 in 29ms (next.js: 2ms, application-code: 27ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/tenants 200 in 28ms (next.js: 1977µs, application-code: 26ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/knowledge-bases 200 in 44ms (next.js: 3ms, application-code: 41ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/login 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET /admin 200 in 15ms (next.js: 1895µs, application-code: 13ms)
+ GET /admin/knowledge-bases 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /admin/users 200 in 48ms (next.js: 2ms, application-code: 46ms)
+ GET /admin/groups 200 in 424ms (next.js: 381ms, application-code: 43ms)
+ GET /admin/knowledge-bases 200 in 29ms (next.js: 1865µs, application-code: 28ms)
+ GET /admin 200 in 26ms (next.js: 2ms, application-code: 24ms)
+ GET /admin/knowledge-bases 200 in 32ms (next.js: 2ms, application-code: 29ms)
+ GET /admin/users 200 in 32ms (next.js: 2ms, application-code: 29ms)
+ GET /admin/groups 200 in 29ms (next.js: 2ms, application-code: 27ms)
+ GET /admin/knowledge-bases 200 in 26ms (next.js: 1832µs, application-code: 24ms)
+[browser] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+ GET /admin/groups 200 in 28ms (next.js: 1734µs, application-code: 26ms)
+ GET /admin/users 200 in 37ms (next.js: 1787µs, application-code: 35ms)
+ GET /admin 200 in 26ms (next.js: 2ms, application-code: 24ms)
+ GET /admin/settings 200 in 363ms (next.js: 334ms, application-code: 29ms)
+ GET /admin 200 in 25ms (next.js: 2ms, application-code: 23ms)
+ GET /admin/users 200 in 27ms (next.js: 3ms, application-code: 24ms)
+ GET /admin 200 in 23ms (next.js: 1701µs, application-code: 22ms)
+ GET /admin/users 200 in 29ms (next.js: 1784µs, application-code: 27ms)
