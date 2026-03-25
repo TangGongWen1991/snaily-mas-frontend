@@ -39,3 +39,30 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Monorepo files (to be removed)
+CHANGELOG.md
+DEPLOYMENT.md
+DOCKER.md
+DOCKER_DEPLOYMENT.md
+DOCKER_FULL_DEPLOYMENT.md
+EXECUTION_PLAN.md
+LICENSE
+docker-compose*.yml
+docker-compose*.env*
+docker-start.*
+docs/DEPLOYMENT.md
+docs/admin-panel-status.md
+docs/multi-tenant-system.md
+"docs/SnailyMAS"*.md
+"docs/养老AI"*.md
